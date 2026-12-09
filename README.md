@@ -3,22 +3,22 @@
 #### Technical Skills: Python, Pandas, Numpy, Matplotlib, Git, SQL, AWS, Pytorch, TensorFlow!
 
 ## Education
-
 - B.Eng., Automotive Engineering | Aliko Dangote University Of Science and Technology (ADUSTECH) (_Currently Level 500 (Final year) Student_)
 - Complete A.I. Machine Learning and Data Science: Zero to Mastery | Zero To Mastery Academy (ZTM)
 
+
 ## CERTIFICATES
-- Artificial Intelligence Engineering | Ed Donner | Date: Oct, 2026 | certification ID: ... <!-- -->
-- PyTorch for Deep Learning BootCamp | Zero To Mastery Academy (ZTM) | Date: Nov, 2025 | certification ID: ... <!-- -->
-- THIRTY DAYS OF PYTHON | ArewaDS | Google Research | Date: 24 -- 03 -- 2023 |Certification ID: ...<!--ADS-23-PY-004-->
-- INTRODUCTION TO PROGRAMMING | Kaggle | Date: 09 -- 11 -- 2023
-- PYTHON PROGRAMMING | Kaggle | Date: 13 -- 11 -- 2023
-- INTRO TO MACHINE LEANING | Kaggle | Date: 16 -- 11 -- 2023
-- INTRODUCTION TO ARTIFICIAL INTELLIGENCE | OPENCLASSROOM | Date: 16 -- 11 -- 2023 | Certification ID: ...<!--1008700983-->
-- NEURAL NETWORK AND DEEP LEARNING | COURSERA | Date: 10 -- 11 -- 2023 | Verification link: ...<!--https://coursera.org/share/bb39ced00a247ed3efba0260548118f9-->
-- PYTHON PROGRAMMING | OPENCLASSROM | Date: 21 -- 11 -- 2023 | Certification ID:  ...<!--9797923898-->
-- COMMAND LINE TERMINAL | OPENCLASSROOM | Date: 23 -- 11 -- 2023 | Certification ID: ...<!--8385917611-->
-- DATA SCIENCE AND MACHINE LEARNING | ArewaDS | Google Research | Date: 25 -- 07 -- 2023
+- Artificial Intelligence Engineering | Ed Donner | Date: October 2026 | Certification ID: ...
+- PyTorch for Deep Learning Bootcamp | Zero To Mastery Academy (ZTM) | Date: November 2025 | Certification ID: ...
+- Thirty Days of Python | ArewaDS & Google Research | Date: March 24, 2023 | Certification ID: ADS-23-PY-004
+- Introduction to Programming | Kaggle | Date: November 9, 2023
+- Python Programming | Kaggle | Date: November 13, 2023
+- Intro to Machine Learning | Kaggle | Date: November 16, 2023
+- Introduction to Artificial Intelligence | OpenClassrooms | Date: November 16, 2023 | Certification ID: ...
+- Neural Networks and Deep Learning | Coursera | Date: November 10, 2023 | [Verification Link](https://coursera.org/share/bb39ced00a247ed3efba0260548118f9)
+- Python Programming | OpenClassrooms | Date: November 21, 2023 | Certification ID: ...
+- Command Line Terminal | OpenClassrooms | Date: November 23, 2023 | Certification ID: ...
+- Data Science and Machine Learning | ArewaDS & Google Research | Date: July, 2023
         
 
 ## Work Experience
@@ -33,9 +33,7 @@
 - **Physics & Mathematics Instructor @ STARACADEMY Extra Moral Lesson Kano State  (_Feb 2019 - Present_)**
   
 
-
 ## Projects
-
 - [E-Commerce Clothing Classifier Model](https://www.datacamp.com/datalab/w/16392ade-7c1d-4d7c-8bd4-24803eb85045)
 
 <img width="500" height="280" alt="E-Commerce Clothing Classifier" src="https://github.com/user-attachments/assets/df3ac912-85ae-4715-afe3-b37fbd0fad07" />
@@ -86,13 +84,15 @@
 
 - [Find Al-amin H Nababa's more Projects Here](https://github.com/Alamein?tab=repositories)
 
-## Talks & Lectures
 
+## Talks & Lectures
 - [To be upload...]()
+
 
 ## Publications
 - [To be uploaded...]()
 - [Alamin H Nababa Medium Data Science Blog](https://medium.com/@alaminhnab4)
+
 
 ## About
 I am a self taught AI/ML Engineer, [Certified Associate Data Scientist](https://www.datacamp.com/certificate/DSA0013045162178) with strong expertise in Python programming, Machine Learning, and Deep Learning. With multiple certifications from platforms like [DataCamp]((https://www.datacamp.com/certificate/DSA0013045162178)), Arewa Data Science Academy, and [Coursera](https://coursera.org/share/f19f408c459a83601afd94498af84217), I combine technical prowess with creativity to solve real-world problems.
@@ -101,8 +101,8 @@ Currently pursuing B.Eng Automotive Engineering specialized in artificial intell
 
 I am passionate about:
 
-Building data-driven solutions for impactful results.
-Innovating at the intersection of technology and engineering.
-Sharing knowledge and empowering others through tech education.
+* Building data-driven solutions for impactful results.
+* Innovating at the intersection of technology and engineering.
+* Sharing knowledge and empowering others through tech education.
 
 With over 5+ practical projects in Python, AI and Machine Learning, I have honed my skills in data analysis, predictive modeling, and artificial intelligence. Whether it's cleaning messy datasets, building machine learning models, or training neural networks, I thrive on turning data into actionable insights.
