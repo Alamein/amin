@@ -6,8 +6,10 @@
 custom_css: /files/style.css
 title: Al-amin Hamza Nababa
 logo: /files/profilepic.png
+
 description: >
-  AUE Student | Certified Data Scientist | Mentor-ArewaDS | 🔬 NLP Fellow  | Self taught AI/ML Engineer
+  Self taught AI/ML Engineer and Certified Data Scientist.
+  NLP Fellow, ArewaDS Mentor, and AUE Student.
 
 theme: jekyll-theme-minimal
 
