@@ -1,5 +1,5 @@
 img[src*="profilepic.png"] {
-  border-radius: 50%;
+  border-radius: 50%; object-fit: cover;
   width: 150px;      /* Adjust size as needed */
   height: 150px;     /* Maintain circular shape */
   object-fit: cover; /* Keeps it centered and cropped if not square */
